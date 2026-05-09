@@ -1,0 +1,6 @@
+junaid  parasetamol 500  5000
+zohaib  hajmola 500  500000
+haseeb  panadol 500  2345
+hassan  nedo 12  1000
+zahid  Panadol 9  90
+gafoor  Ok 9  90
